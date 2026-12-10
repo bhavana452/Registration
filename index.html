@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundation Day Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>23rd Foundation Day Celebration</h1>
+            <p>Student Cultural Events Registration – 2026</p>
+        </header>
+
+        <form id="registrationForm" action="register.php" method="POST">
+
+            <h2>Participant Details</h2>
+
+            <label>Participant Name / Group Name</label>
+           <input type="text" id="name" name="participant_name" placeholder="Enter your name" required>
+
+            <label>USN</label>
+           <input type="text" id="usn" name="usn" placeholder="Enter your USN" required>
+
+            <label>Department</label>
+           <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>ISE</option>
+                <option>AI & ML</option>
+                <option>ECE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Electrical</option>
+            </select>
+
+            <label>Contact Number</label>
+            <input type="tel" id="contact" name="contact_number" placeholder="Enter contact number" required>
+
+            <h2>Select Cultural Activities</h2>
+            <p class="hint">You can select multiple activities.</p>
+
+            <div class="activities">
+                <label><input type="checkbox" name="activities[]" value="Dance"> Dance</label>
+                <label><input type="checkbox" name="activities[]" value="Anchoring"> Anchoring</label>
+                <label><input type="checkbox" name="activities[]" value="Singing"> Singing</label>
+                <label><input type="checkbox" name="activities[]" value="Drama"> Drama</label>
+                <label><input type="checkbox" name="activities[]" value="Welcome Speech"> Welcome Speech</label>
+                <label><input type="checkbox" name="activities[]" value="Stand-up Comedy"> Stand-up Comedy</label>
+                <label><input type="checkbox" name="activities[]" value="Mime"> Mime</label>
+                <label><input type="checkbox" id="othersCheck" name="activities[]" value="Others"> Others</label>
+            </div>
+
+            <div id="otherBox" class="hidden">
+                <label>Specify Other Activity</label>
+               <input type="text" id="otherActivity" name="other_activity" placeholder="Enter activity name">
+            </div>
+
+            <label>Performance Duration</label>
+           <input type="text" id="duration" name="duration" placeholder="Example: 5 minutes" required>
+
+            <label>Additional Information</label>
+           <textarea id="message" name="additional_info" placeholder="Enter additional details (optional)"></textarea>
+
+            <button type="submit">Submit Registration</button>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
